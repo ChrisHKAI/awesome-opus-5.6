@@ -1,0 +1,1357 @@
+{
+  "checked_at": "2026-12-22 11:07:11 Asia/Hong_Kong(UTC+8)",
+  "method": "GET x.com status pages (HTML must contain the status id, else blocked); official spec pages checked as external URLs",
+  "x_links_checked": 221,
+  "summary": {
+    "ok": 3,
+    "blocked": 221,
+    "dead": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "kind": "external",
+      "http_status": 200,
+      "class": "ok"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "kind": "external",
+      "http_status": 200,
+      "class": "ok"
+    },
+    {
+      "url": "https://www.anthropic.com/claude/opus",
+      "kind": "external",
+      "http_status": 200,
+      "class": "ok"
+    },
+    {
+      "url": "https://x.com/0xAndriy_L/status/2135100400445579395",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/0xBOYD/status/2135162802813984953",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/0xaneri/status/2135132775699333357",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/0xaneri/status/2135157560034595317",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/0xdavincio/status/2135165168577355861",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/0xkrystalll/status/2135165415877742597",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/1024DevHub/status/2135111843488452823",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/3h0ll7/status/2135165041246605315",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/3h0ll7/status/2135165969634844930",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AI_Screening/status/2135108839012000168",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AI_Screening/status/2135117669573759443",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Agent37HQ/status/2135158399025475814",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AiBattle_/status/2135121595001876557",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AmirMushich/status/2135153900714160129",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AndrewOnXYZ/status/2135158297049047188",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ApeironEngine/status/2135159653893886197",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ArtificialAnlys/status/2135099265554997386",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ArvinSDAR/status/2135160009315307881",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/AureaLibe/status/2135140088690717180",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Aventurinedre_m/status/2135163690383212804",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Aygramm_/status/2135124602020131203",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Bhavani_00007/status/2135107862800236584",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/BiskeyGames/status/2135156105756209376",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/BraginZxc/status/2135156065918472681",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ClaudeCodeLog/status/2135100881657901145",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135106428486791660",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135116570699657491",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135133028045173113",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/DavidOndrej1/status/2135116300762398875",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/DaxiaZ92304/status/2135128157825253591",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/DaxiaZ92304/status/2135156057303650538",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/DegenOfWar/status/2135138928542015969",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Ericbn09/status/2135120404297687171",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Fidrek1/status/2135161667306578413",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ForwardEditor/status/2135105319038865833",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/FrontierAndy/status/2135125048394744005",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/GlobalFeedAI/status/2135136804583924115",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Intelligence_ai/status/2135120855051259975",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/JalonneCLI/status/2135107285789622299",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/JamesDa55049936/status/2135159631861395897",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Junshan_Huang/status/2135166540538380451",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/KenGrayAI/status/2135158217655157140",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/LatentOperatorX/status/2135155406247006441",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/LeoEverFlow/status/2135150823998881919",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/LeoEverFlow/status/2135166678329696439",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Leo_Elory/status/2135137966590984366",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Li09536685/status/2135155981080539572",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/LinearUncle/status/2135159376176652361",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/LionelNguyen19/status/2135113588859654599",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/LordMarket22/status/2135141601819365521",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/MelihKarakelle/status/2135166935591494081",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Michaelskywal/status/2135100685297299545",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/MikelEcheve/status/2135107076523475026",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/MrTacticalX/status/2135123633106452937",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/MrTacticalX/status/2135162806773424577",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Mr_Buzzoni/status/2135108558983422138",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/N1njaCodex/status/2135129312168735103",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/NaceAI/status/2135145327359340698",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/NicolaManzini/status/2135107265841541469",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/NotTomBrown/status/2135099347897598290",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Parsats_eth/status/2135131456867352649",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/PokeBenchTV/status/2135165812444995848",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ROW_yuishinsha/status/2135140691072417804",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/SamGCoder/status/2135117026045927487",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/SimonasLTU1/status/2135100399908802694",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/SimonasLTU1/status/2135156749036589256",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/SleepyTigerCap/status/2135152103786189278",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/StellonixRBLX/status/2135166686256861471",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Timmonsays/status/2135152344577024465",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/TongZha58836739/status/2135106247250543069",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/TweedBeetle/status/2135164743794987050",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/TylerNishida/status/2135142507201839142",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Vlixsi/status/2135115705271927027",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/Whats_AI/status/2135163624822092197",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ZYSELFTECH/status/2135148497812996259",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ZazaGDev/status/2135166678267015603",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ZhouTalks/status/2135160513604763909",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/_nibsy/status/2135165947769974857",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/abhinavm945/status/2135133538538394104",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/abhinavm945/status/2135156307074441336",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/adamdotnew/status/2135166274762350943",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/adamm285/status/2135143582080159922",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/adarshzpatel/status/2135143514380050941",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/adilinthewild/status/2135155592172052950",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/aipulseda1ly/status/2135166921582485805",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alex_grankin/status/2135126916458041484",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alex_grankin/status/2135161564944842937",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alex_grankin/status/2135161912836890797",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alex_grankin/status/2135163408215609639",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexalbert__/status/2135098939296923754",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexalbert__/status/2135100921264971953",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexalbert__/status/2135103654160220499",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexalbert__/status/2135109365401309225",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexalbert__/status/2135115179168072052",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexmichael/status/2135100796190765500",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/alexmichael/status/2135119080671564022",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/algorizmalabs/status/2135130959527768276",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/analogalok/status/2135121550433259875",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/arimxyer/status/2135116992042696863",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/artificialgent/status/2135132544328740946",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/axultan/status/2135136532034093296",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ayhankorkmaz_/status/2135145392538845382",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/bcherny/status/2135104183485501802",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/bherbruckx/status/2135120874244362516",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/birmeya/status/2135121008453710057",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/camperaigg/status/2135112396972949754",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/carloscastrodev/status/2135156706414096657",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/cfenghub/status/2135159128519840055",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/charliejhills/status/2135164807540273285",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/charliejhills/status/2135165723203055903",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/chazm_ball/status/2135164896555806886",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/chetaslua/status/2135152253741011212",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/chrysanthemumXX/status/2135165923531063795",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/cjav_dev/status/2135107567672258742",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097185549070631",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097186740224220",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097188522901882",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097190540304471",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097194029949001",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097195284324682",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097198140395998",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097199315087613",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135097200468177302",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135101202266481127",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145195868155910",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145197570859121",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145199773073510",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145201278599414",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145202864337094",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145204839497902",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145207641317587",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145209017118991",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145210166251836",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/claudeai/status/2135145214217965960",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/cloud56754564/status/2135165592483098981",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/csmsbrk/status/2135166253585277138",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/davit__yan/status/2135118699564544089",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/developedbyed/status/2135144631000264717",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/devin_1025/status/2135158033542234363",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/devin_1025/status/2135163416985616570",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/devteamdrew/status/2135139612633022799",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/dfeinition/status/2135098550564348191",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/dfeinition/status/2135100077215461639",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/dfeinition/status/2135105022929310040",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/dilemma017/status/2135163876358463852",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/duoyun_77/status/2135165910847738286",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/everreset/status/2135146855218749753",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/feedfolioapp/status/2135126932995936706",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ficarolls/status/2135147770101084554",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/flxrnc/status/2135162447145169323",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/frogtian1/status/2135163104472584520",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/hashir/status/2135165504021279203",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/heyrobmartin/status/2135160947291668877",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/higgsfield_ai/status/2135151626411536883",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/higgsfield_ai/status/2135155048070230497",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/hualulinyun/status/2135165597071913391",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/ioana_teleanu/status/2135102532661973196",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/itsluneri/status/2135153910851486188",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/itsnoahd/status/2135161169862168830",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/jace404/status/2135153104194785374",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/jazzplane/status/2135097194445189502",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/jun1228909/status/2135165334953017833",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/kagulos/status/2135125635500827078",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/kamsakihiyuuma/status/2135165637924422123",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/keyfragz20/status/2135126710068838557",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/kneezyai/status/2135166385529504220",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/kumachi_ai/status/2135166426763657378",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/leo114119/status/2135154693550866604",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/loafroom/status/2135166558116978995",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/loktar00/status/2135133822044029057",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/luckeyfaraday/status/2135159631865364877",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/lumeroute/status/2135166844118200356",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mannat_singh/status/2135097899486994719",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/manngamaromeru/status/2135107062527058360",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/markletree/status/2135099137729478805",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/martincsweiss1/status/2135163970868945322",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mattjohnston_ai/status/2135163208906469387",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mattshumer_/status/2135099064027140244",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mikeyk/status/2135098026037571710",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mikeyk/status/2135098028688331047",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/minchoi/status/2135124328073363538",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mirku21/status/2135118250610508201",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/miruma0519/status/2135163613673668730",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mojunel/status/2135125123791311293",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/momentum821/status/2135165849564794885",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/morganlinton/status/2135130339479896485",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/mxllkm/status/2135164665608962544",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/n1tr0maverick/status/2135166613783785785",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/nemorexyz/status/2135157472297968087",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/neuralkian/status/2135138477708874096",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/nic0203/status/2135109402218967168",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/oguzsai/status/2135133863798317339",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/omercoskun_tech/status/2135149389937070325",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/owensbla/status/2135164463406039532",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/phosphenq/status/2135138974586880239",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/profpicsou/status/2135131805162619185",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/pwnies/status/2135107242966024279",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/qingzhoucloud/status/2135142710105542998",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/qp_rexy/status/2135161839696965868",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/robertiuoras/status/2135130686717931644",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/robertiuoras/status/2135148335153729977",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/robertiuoras/status/2135163432454471971",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/samthesam103/status/2135163283749671087",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/shreyanbr/status/2135102181540086210",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/skibumtrading/status/2135166349911765183",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/studio_yebisu/status/2135166995490656569",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/sunset_evm/status/2135154663779377282",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/tauwori/status/2135158730333507860",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/theo/status/2135155756668477687",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/tricko3D/status/2135162029832851520",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/verysmallwoods/status/2135166206227169346",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/vib3coded/status/2135143573309772287",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/vib3coded/status/2135144005864480977",
+      "kind": "external",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/voidshivendra/status/2135166242034262427",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/web3lock/status/2135164239643808202",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/xiaoguai236/status/2135164475061985766",
+      "kind": "excluded",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/xiax0603/status/2135118042602590272",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    },
+    {
+      "url": "https://x.com/yuya_bonheur/status/2135166667588305045",
+      "kind": "post",
+      "http_status": 200,
+      "class": "blocked"
+    }
+  ]
+}
